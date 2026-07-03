@@ -1,0 +1,3 @@
+## 2026-07-03 - Accessible focus states and ARIA labels for brutalist design
+**Learning:** The `.brutal-*` CSS classes use `outline: none` to fit the brutalist aesthetic, which completely removes default browser focus indicators, breaking keyboard navigation. Icon-only buttons also lacked screen-reader context.
+**Action:** Always pair custom component classes that remove outlines with explicit Tailwind `focus-visible:*` classes (like `focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none`) and add `aria-label`s to icon-only interactive elements to ensure a11y without compromising the visual style.
