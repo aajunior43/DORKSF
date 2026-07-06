@@ -1,0 +1,3 @@
+## 2026-07-06 - Custom Design Systems and Focus Outlines
+**Learning:** Custom design systems, particularly brutalist ones relying on custom CSS classes (like `.brutal-*`), often strip default focus outlines (e.g., `outline: none`) to maintain aesthetic consistency, which breaks keyboard accessibility.
+**Action:** Always systematically check interactive elements styled with custom classes for missing focus states. Use Tailwind's `focus-visible:ring-* focus-visible:outline-none` utilities to restore visible, accessible focus indicators specifically for keyboard navigation without affecting mouse users.
