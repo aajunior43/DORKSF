@@ -1,0 +1,3 @@
+## 2025-03-08 - Accessible Focus States for Brutalist Design
+**Learning:** The `.brutal-*` custom CSS classes in this project use `outline: none`, completely removing default focus indicators and breaking keyboard navigation.
+**Action:** Always append `focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none` via Tailwind classes to any interactive elements using the `.brutal-*` design system to restore standard, accessible focus states.
