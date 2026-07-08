@@ -1,0 +1,3 @@
+## 2025-02-25 - Standardizing Focus Rings in Brutalist Designs with outline: none
+**Learning:** When using custom brutalist design systems that globally apply `outline: none` to inputs or interactive elements to remove default browser styling, native focus indicators are completely lost, severely impacting keyboard accessibility. The programmatic `.brutal-*` classes alone do not suffice.
+**Action:** Always explicitly add standardized Tailwind utility classes `focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none` to all interactive elements (`button`, `input`, etc.) when `outline: none` is present in the CSS to restore accessible keyboard focus states in a way that respects the brutalist aesthetic.
