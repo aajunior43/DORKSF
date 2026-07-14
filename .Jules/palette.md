@@ -1,0 +1,3 @@
+## 2024-05-15 - Brutal Design System Overrides Focus Indicators
+**Learning:** The `.brutal-*` custom CSS classes (specifically `.brutal-input` and `.brutal-button`) in this app's design system explicitly define `outline: none` and custom hover/active states, which entirely removes default browser focus indicators, breaking keyboard accessibility for interactive elements.
+**Action:** When adding or modifying interactive elements using the brutalist design system, always append standard Tailwind focus-visible utilities (`focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none`) to ensure keyboard users have clear visual feedback without compromising the aesthetic.
