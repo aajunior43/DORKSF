@@ -34,8 +34,9 @@ const DorkCard: React.FC<DorkCardProps> = ({ dork }) => {
         
         <div className="flex gap-4">
           <button 
+            aria-label="Copy"
             onClick={handleCopy}
-            className={`brutal-button w-12 h-12 flex items-center justify-center hover:bg-black hover:text-white ${copied ? 'bg-green-400' : ''}`}
+            className={`brutal-button w-12 h-12 flex items-center justify-center hover:bg-black hover:text-white focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none ${copied ? 'bg-green-400' : ''}`}
             title="COPIAR"
           >
             {copied ? (
@@ -45,8 +46,9 @@ const DorkCard: React.FC<DorkCardProps> = ({ dork }) => {
             )}
           </button>
           <button 
+            aria-label="Search"
             onClick={handleOpenInGoogle}
-            className="brutal-button w-12 h-12 flex items-center justify-center hover:bg-black hover:text-white"
+            className="brutal-button w-12 h-12 flex items-center justify-center hover:bg-black hover:text-white focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none"
             title="SEARCH"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
