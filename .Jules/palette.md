@@ -1,0 +1,3 @@
+## 2025-03-01 - Brutalist Design Keyboard Accessibility
+**Learning:** The custom brutalist CSS utility classes (`.brutal-input`, `.brutal-button`) in this project intentionally remove default browser focus indicators (using `outline: none` or similar custom styling). This causes critical accessibility issues for keyboard navigation, as users cannot see which interactive element currently has focus.
+**Action:** When adding or modifying interactive elements (inputs, buttons, links) that use `.brutal-*` classes, ALWAYS explicitly add the standardized Tailwind focus classes: `focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none` to restore a highly visible, on-brand focus indicator for keyboard users without affecting mouse interactions.
