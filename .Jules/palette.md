@@ -1,0 +1,3 @@
+## 2024-07-26 - Restoring Keyboard Focus in Brutalist Design Systems
+**Learning:** Custom UI frameworks (like `.brutal-*` classes) often set `outline: none` to implement their own visual styles (e.g., box-shadows). This inadvertently destroys standard keyboard focus indicators, making the site difficult to navigate for keyboard-only or assistive technology users.
+**Action:** When working with design systems that override or remove default outlines, always implement explicit, visible focus states using utility classes like `focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none` (if using Tailwind) to maintain accessibility without compromising the aesthetic.
