@@ -1,0 +1,3 @@
+## 2024-05-14 - Keyboard Navigation in Brutalist UI
+**Learning:** This app's brutalist design system components (using `.brutal-*` classes) inherently strip default focus indicators (`outline: none`), making the application entirely inaccessible to keyboard navigation by default. Relying solely on hover states for interactive elements like inputs and buttons breaks fundamental accessibility rules.
+**Action:** Always ensure that custom brutalist components have explicit `focus-visible` utility classes applied (e.g., `focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none`) to restore accessible keyboard focus states without compromising the intended design aesthetic on pointer interactions.
