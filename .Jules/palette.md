@@ -1,0 +1,3 @@
+## 2025-03-05 - Brutalist Design vs Accessibility
+**Learning:** Custom brutalist UI classes (like `.brutal-*`) often implement `outline: none` to achieve a specific flat/sharp aesthetic, which entirely removes default browser focus indicators, severely impacting keyboard accessibility.
+**Action:** Standardize accessible focus states for interactive elements in this design system using Tailwind classes: `focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none`. This restores keyboard navigation visibility while matching the brutalist, high-contrast aesthetic (thick black borders).
