@@ -1,0 +1,3 @@
+## 2024-08-06 - Missing Focus Indicators & Localized Attributes
+**Learning:** The `.brutal-*` custom CSS classes used in this project's brutalist design system include `outline: none`, completely stripping default focus indicators which severely impacts keyboard navigation accessibility. Furthermore, some icon-only buttons lacked ARIA labels and had English `title` attributes in a Portuguese application context.
+**Action:** Consistently apply `focus-visible:ring-4 focus-visible:ring-black focus-visible:outline-none` via Tailwind classes to all interactive elements to restore keyboard focus states without breaking the brutalist aesthetic, and ensure localized `aria-label` attributes are included for icon-only components.
